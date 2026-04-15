@@ -7,7 +7,12 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name=".idea" />
+        <module name="jackson-databind" />
+        <module name="jackson-databind (1)" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="src" target="26" />
+    </bytecodeTargetLevel>
   </component>
 </project>
